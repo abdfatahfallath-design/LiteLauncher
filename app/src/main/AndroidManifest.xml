@@ -7,7 +7,8 @@
         </intent>
     </queries>
     <application
-        android:icon="@android:drawable/sym_def_app_icon"
+        android:name=".LiteApp"
+        android:icon="@drawable/ic_launcher"
         android:label="لانشر خفيف"
         android:theme="@android:style/Theme.DeviceDefault.Wallpaper.NoTitleBar">
         <activity
